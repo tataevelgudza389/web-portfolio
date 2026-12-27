@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172124">
+  <title>Контур — CRM для студии</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#deals"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>Контур</a>
+    <div class="workspace"><span class="workspace-icon" aria-hidden="true">Ф</span><div><strong>Студия Фокус</strong><small>Рабочее пространство</small></div></div>
+    <nav aria-label="Разделы CRM">
+      <a href="#deals" data-page="deals"><span aria-hidden="true">▥</span> Сделки</a>
+      <a href="#contacts" data-page="contacts"><span aria-hidden="true">◎</span> Контакты</a>
+    </nav>
+    <div class="profile"><span class="avatar" aria-hidden="true">АМ</span><div><strong>Анна Морозова</strong><small>Менеджер</small></div></div>
+  </aside>
+
+  <main>
+    <header class="topbar"><p>Студия Фокус <span aria-hidden="true">/</span> <strong id="breadcrumb">Сделки</strong></p><span class="demo"><i></i> Демо-пространство</span></header>
+    <div class="content">
+      <div class="page-heading">
+        <div><h1 id="page-title">Воронка сделок</h1><p id="page-description">Следите за переговорами и сроками в одном месте.</p></div>
+        <button type="button" class="primary" id="new-deal"><span aria-hidden="true">+</span> Новая сделка</button>
+      </div>
+      <section id="metrics" class="metrics" aria-label="Показатели сделок"></section>
+      <section class="pipeline" aria-label="Рабочая область">
+        <div class="toolbar">
+          <div class="views" aria-label="Вид сделок">
+            <button type="button" data-view="board" aria-pressed="true"><span aria-hidden="true">▥</span> Воронка</button>
+            <button type="button" data-view="list" aria-pressed="false"><span aria-hidden="true">☰</span> Список</button>
+          </div>
+          <div class="filters">
+            <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по сделкам" aria-label="Поиск по сделкам"></label>
+            <select id="owner-filter" aria-label="Ответственный"><option value="">Все менеджеры</option></select>
+          </div>
+        </div>
+        <div id="results"></div>
+      </section>
+      <p class="notice" role="status" id="notice"></p>
+    </div>
+  </main>
+
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="deal-form">
+      <header class="dialog-header"><h2 id="editor-title">Новая сделка</h2><button class="close" type="button" aria-label="Закрыть">×</button></header>
+      <div class="fields">
+        <label class="wide">Название сделки<input name="title" maxlength="70" required autofocus></label>
+        <label>Компания<input name="company" maxlength="50" required></label>
+        <label>Контакт<input name="person" maxlength="50" required></label>
+        <label>Сумма, ₽<input name="amount" type="number" min="0" max="999999999" step="1" required></label>
+        <label>Срок<input name="due" type="date"></label>
+        <label>Ответственный<select name="owner"></select></label>
+        <label>Этап<select name="stage"></select></label>
+        <label class="wide">Заметка<textarea name="note" rows="3" maxlength="400"></textarea></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="secondary cancel">Отмена</button><button type="submit" class="primary">Сохранить</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

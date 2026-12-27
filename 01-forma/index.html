@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FORMA — студия архитектуры и интерьеров. Проектируем частные дома и квартиры.">
+  <meta name="theme-color" content="#f3f0e9">
+  <title>FORMA — архитектура и интерьеры</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Golos+Text:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="masthead wrap" id="top">
+    <a class="brand" href="#top" aria-label="FORMA, на главную">FORMA<span>.</span></a>
+    <nav id="navigation" aria-label="Основная навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#studio">О студии</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#contact">Обсудить проект <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Меню <span aria-hidden="true"></span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.jpg" alt="" fetchpriority="high">
+      <div class="hero-content">
+        <p class="eyebrow hero-label"><span></span> Студия архитектуры и интерьеров</p>
+        <h1 id="hero-title">Пространство<br> <em>для жизни.</em></h1>
+        <p class="hero-description">Проектируем дома и интерьеры<br> с вниманием к свету, материалам и деталям.</p>
+        <a class="hero-cta" href="#projects">Смотреть проекты <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-caption"><span></span> Дом у сосен <span class="caption-divider">/</span> Репино</div>
+    </section>
+
+    <section id="projects" class="projects wrap">
+      <div class="section-heading reveal">
+        <p class="eyebrow section-label"><span></span> Портфолио</p>
+        <h2>Избранные <em>проекты</em></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project reveal">
+          <a class="project-link" href="assets/patio.jpg" data-project="pines">
+            <div class="project-image"><img src="assets/patio.jpg" alt="Одноэтажный бетонный дом с деревянной террасой среди сосен" loading="lazy"></div>
+            <div class="project-caption">
+              <div><h3>Дом у сосен</h3><p>Архитектура и интерьер · Репино</p></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="project reveal">
+          <a class="project-link" href="assets/city.jpg" data-project="apartment">
+            <div class="project-image"><img src="assets/city.jpg" alt="Кресло из светлой ткани рядом с деревянной панелью в городской квартире" loading="lazy"></div>
+            <div class="project-caption">
+              <div><h3>Квартира на Петроградской</h3><p>Частный интерьер · Санкт-Петербург</p></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="studio" class="studio">
+      <div class="wrap studio-layout reveal">
+        <p class="eyebrow section-label"><span></span> О студии</p>
+        <div>
+          <h2>Проектируем от плана<br> <em>до детали.</em></h2>
+          <p>Начинаем с разговора о том, как вы живёте. Затем продумываем планировку, свет и материалы. Ведём проект от первых эскизов до подбора мебели и авторского надзора.</p>
+          <ul class="services" aria-label="Услуги студии">
+            <li>Архитектурное проектирование</li>
+            <li>Дизайн интерьера</li>
+            <li>Комплектация и авторский надзор</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner reveal">
+        <p class="eyebrow section-label"><span></span> Контакты</p>
+        <h2>Расскажите<br> <em>о вашем проекте.</em></h2>
+        <a class="contact-email" href="mailto:hello@forma.example?subject=Новый%20проект">hello@forma.example <span aria-hidden="true">↗</span></a>
+        <p class="demo-note">Концепт для портфолио. Почта демонстрационная.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="FORMA, наверх">FORMA<span>.</span></a>
+      <a class="back-top" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" aria-labelledby="project-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть проект" autofocus>×</button></form>
+    <img class="dialog-image" alt="">
+    <div class="dialog-copy"><h2 id="project-title"></h2><p></p></div>
+  </dialog>
+</body>
+</html>

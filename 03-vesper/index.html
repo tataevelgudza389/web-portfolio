@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="VÈSPER — концепт независимого парфюмерного дома. Три композиции и набор для знакомства с коллекцией.">
+  <title>VÈSPER — независимая парфюмерия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="masthead" id="top">
+    <div class="frame masthead-content">
+      <a class="brand" href="#top" aria-label="VÈSPER, на главную">VÈSPER</a>
+      <nav class="navigation" id="navigation" aria-label="Навигация по сайту">
+        <a href="#collection">Коллекция</a>
+        <a href="#house">О марке</a>
+      </nav>
+      <a class="header-link" href="#discovery">Набор пробников <span aria-hidden="true">↗</span></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="navigation" type="button" hidden>Меню <span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-media" aria-hidden="true"><img src="assets/hero.jpg" alt="" fetchpriority="high"></div>
+      <div class="frame hero-inner">
+        <div class="hero-copy">
+          <p class="label hero-label">Независимая парфюмерия</p>
+          <h1 id="main-title">После<br><span>темноты.</span></h1>
+          <p class="hero-description">Три аромата о том, как меняются знакомые ноты с наступлением ночи.</p>
+          <a class="button button-primary" href="#collection">Открыть коллекцию <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-caption"><span></span> DEEP IRIS <span class="caption-divider">/</span> EAU DE PARFUM</div>
+      </div>
+    </section>
+
+    <section class="collection frame" id="collection" aria-labelledby="collection-title">
+      <div class="section-header reveal">
+        <div>
+          <p class="label">Коллекция</p>
+          <h2 id="collection-title">Три композиции</h2>
+        </div>
+        <p class="collection-format">Парфюмерная вода · 50 мл</p>
+      </div>
+      <div class="product-grid">
+        <article class="product reveal" style="--product-accent: #c7bcdf">
+          <a class="product-link" href="assets/iris.jpg" data-scent="iris">
+            <div class="product-photo"><img src="assets/iris.jpg" alt="Флакон Deep Iris из дымчатого стекла" width="1024" height="1536" loading="lazy"></div>
+            <div class="product-caption">
+              <div><h3>Deep Iris</h3><p>Ирис · фиалка · мускус</p></div>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="product reveal" style="--product-accent: #d7ae91">
+          <a class="product-link" href="assets/cedar.jpg" data-scent="cedar">
+            <div class="product-photo"><img src="assets/cedar.jpg" alt="Флакон Cedar Resin из янтарного стекла" width="1024" height="1536" loading="lazy"></div>
+            <div class="product-caption">
+              <div><h3>Cedar Resin</h3><p>Кедр · лабданум · бензоин</p></div>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="product reveal" style="--product-accent: #a9c5b7">
+          <a class="product-link" href="assets/tea.jpg" data-scent="tea">
+            <div class="product-photo"><img src="assets/tea.jpg" alt="Флакон Black Tea из оливкового стекла" width="1024" height="1536" loading="lazy"></div>
+            <div class="product-caption">
+              <div><h3>Black Tea</h3><p>Чёрный чай · бергамот · ветивер</p></div>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="house" id="house" aria-labelledby="house-title">
+      <div class="frame house-inner reveal">
+        <p class="label">О марке</p>
+        <div>
+          <h2 id="house-title">Аромат вблизи<span>.</span></h2>
+          <p>В каждой композиции VÈSPER есть нота, которая задаёт характер. Ирис оставляет холодный пудровый след, кедр становится теплее на коже, а чёрный чай сохраняет лёгкую терпкость до самого конца.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="discovery" id="discovery" aria-labelledby="discovery-title">
+      <div class="frame discovery-inner reveal">
+        <div>
+          <p class="label">Набор пробников</p>
+          <h2 id="discovery-title" lang="en">Discovery Set</h2>
+          <p>Три аромата по 2 мл. Каждый можно носить несколько дней, чтобы услышать, как меняется его звучание на коже.</p>
+        </div>
+        <details class="set-details">
+          <summary>Состав набора <span aria-hidden="true">+</span></summary>
+          <ul>
+            <li><span>Deep Iris</span><span>2 мл</span></li>
+            <li><span>Cedar Resin</span><span>2 мл</span></li>
+            <li><span>Black Tea</span><span>2 мл</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="frame footer-inner">
+      <a class="brand" href="#top" aria-label="VÈSPER, наверх">VÈSPER</a>
+      <p>Концепт парфюмерного дома для портфолио</p>
+      <a class="back-top" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="scent-dialog" aria-labelledby="scent-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть карточку аромата" autofocus>×</button></form>
+    <div class="dialog-layout">
+      <img class="dialog-photo" alt="">
+      <div class="dialog-copy">
+        <p class="label">Парфюмерная вода · 50 мл</p>
+        <h2 id="scent-title"></h2>
+        <p class="dialog-description"></p>
+        <dl class="notes">
+          <div><dt>Верхние ноты</dt><dd></dd></div>
+          <div><dt>Сердце</dt><dd></dd></div>
+          <div><dt>База</dt><dd></dd></div>
+        </dl>
+        <a class="button button-primary dialog-set" href="#discovery">К набору пробников <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
